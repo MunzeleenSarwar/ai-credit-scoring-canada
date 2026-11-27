@@ -1,0 +1,10 @@
+variation,model,gap_gig_pp,gap_recent_gig_pp
+Gig income variation mean = 0.30,Traditional,-13.0,-35.75
+Gig income variation mean = 0.45,Traditional,-13.749999999999996,-36.5
+Gig income variation mean = 0.60,Traditional,-14.5625,-37.3125
+Reference approval target = 70%,Traditional,-16.1875,-38.9375
+Reference approval target = 70%,Alternative data,-7.624999999999993,-24.25
+Reference approval target = 80%,Traditional,-13.749999999999996,-36.5
+Reference approval target = 80%,Alternative data,-4.75000000000001,-19.062500000000004
+Reference approval target = 90%,Traditional,-10.250000000000004,-29.312499999999996
+Reference approval target = 90%,Alternative data,-3.8125000000000075,-13.5625

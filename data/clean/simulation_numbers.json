@@ -1,0 +1,801 @@
+{
+ "seed": 42,
+ "n_applicants": 20000,
+ "n_train": 12000,
+ "n_test": 8000,
+ "overall_true_default_rate": 0.0851,
+ "results": {
+  "Traditional": {
+   "metrics": {
+    "Canadian-born salaried": {
+     "n": 1600,
+     "approval_rate": 0.7925,
+     "false_rejection_rate_creditworthy": 0.18994043679682326,
+     "default_rate_among_approved": 0.03470031545741325,
+     "true_default_rate": 0.055625
+    },
+    "Established immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.795625,
+     "false_rejection_rate_creditworthy": 0.19151756129887343,
+     "default_rate_among_approved": 0.041633935585231735,
+     "true_default_rate": 0.056875
+    },
+    "Gig / self-employed": {
+     "n": 1600,
+     "approval_rate": 0.655,
+     "false_rejection_rate_creditworthy": 0.3192360163710778,
+     "default_rate_among_approved": 0.04770992366412214,
+     "true_default_rate": 0.08375
+    },
+    "Recent immigrant gig": {
+     "n": 1600,
+     "approval_rate": 0.4275,
+     "false_rejection_rate_creditworthy": 0.5464285714285715,
+     "default_rate_among_approved": 0.07163742690058479,
+     "true_default_rate": 0.125
+    },
+    "Recent immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.539375,
+     "false_rejection_rate_creditworthy": 0.4409340659340659,
+     "default_rate_among_approved": 0.056778679026651215,
+     "true_default_rate": 0.09
+    }
+   },
+   "auc": 0.7100990346584044,
+   "accuracy": 0.918,
+   "cutoff_prob_no_default": 0.9055181950159135
+  },
+  "No postal code": {
+   "metrics": {
+    "Canadian-born salaried": {
+     "n": 1600,
+     "approval_rate": 0.79,
+     "false_rejection_rate_creditworthy": 0.19258769027134348,
+     "default_rate_among_approved": 0.03481012658227848,
+     "true_default_rate": 0.055625
+    },
+    "Established immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.791875,
+     "false_rejection_rate_creditworthy": 0.19615639496355197,
+     "default_rate_among_approved": 0.042620363062352014,
+     "true_default_rate": 0.056875
+    },
+    "Gig / self-employed": {
+     "n": 1600,
+     "approval_rate": 0.656875,
+     "false_rejection_rate_creditworthy": 0.3192360163710778,
+     "default_rate_among_approved": 0.05042816365366318,
+     "true_default_rate": 0.08375
+    },
+    "Recent immigrant gig": {
+     "n": 1600,
+     "approval_rate": 0.43,
+     "false_rejection_rate_creditworthy": 0.5407142857142857,
+     "default_rate_among_approved": 0.06540697674418605,
+     "true_default_rate": 0.125
+    },
+    "Recent immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.549375,
+     "false_rejection_rate_creditworthy": 0.4320054945054945,
+     "default_rate_among_approved": 0.05915813424345848,
+     "true_default_rate": 0.09
+    }
+   },
+   "auc": 0.7084062300508629,
+   "accuracy": 0.918,
+   "cutoff_prob_no_default": 0.9054629989909874
+  },
+  "Alternative data": {
+   "metrics": {
+    "Canadian-born salaried": {
+     "n": 1600,
+     "approval_rate": 0.77875,
+     "false_rejection_rate_creditworthy": 0.2025148908007942,
+     "default_rate_among_approved": 0.03290529695024077,
+     "true_default_rate": 0.055625
+    },
+    "Established immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.85125,
+     "false_rejection_rate_creditworthy": 0.1378396288933068,
+     "default_rate_among_approved": 0.044787077826725405,
+     "true_default_rate": 0.056875
+    },
+    "Gig / self-employed": {
+     "n": 1600,
+     "approval_rate": 0.73125,
+     "false_rejection_rate_creditworthy": 0.24351978171896316,
+     "default_rate_among_approved": 0.05213675213675214,
+     "true_default_rate": 0.08375
+    },
+    "Recent immigrant gig": {
+     "n": 1600,
+     "approval_rate": 0.588125,
+     "false_rejection_rate_creditworthy": 0.37857142857142856,
+     "default_rate_among_approved": 0.07545164718384698,
+     "true_default_rate": 0.125
+    },
+    "Recent immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.684375,
+     "false_rejection_rate_creditworthy": 0.2912087912087912,
+     "default_rate_among_approved": 0.057534246575342465,
+     "true_default_rate": 0.09
+    }
+   },
+   "auc": 0.7201753412725552,
+   "accuracy": 0.917875,
+   "cutoff_prob_no_default": 0.8864167732723602
+  }
+ },
+ "bootstrap_ci": {
+  "Traditional": {
+   "Canadian-born salaried": {
+    "approval_ci": [
+     0.7725,
+     0.81125
+    ],
+    "frr_ci": [
+     0.1711544019653495,
+     0.20975654278854733
+    ],
+    "approval_gap_pp_ci": [
+     0.0,
+     0.0
+    ],
+    "frr_gap_pp_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "Established immigrant salaried": {
+    "approval_ci": [
+     0.776234375,
+     0.814375
+    ],
+    "frr_ci": [
+     0.17190583089534517,
+     0.21094355461733516
+    ],
+    "approval_gap_pp_ci": [
+     -2.500000000000002,
+     3.0015625000000012
+    ],
+    "frr_gap_pp_ci": [
+     -2.6237645673839642,
+     2.8335480315122763
+    ]
+   },
+   "Recent immigrant salaried": {
+    "approval_ci": [
+     0.51625,
+     0.5637812499999999
+    ],
+    "frr_ci": [
+     0.4139822942599328,
+     0.4646652471835241
+    ],
+    "approval_gap_pp_ci": [
+     -28.250000000000007,
+     -22.187500000000004
+    ],
+    "frr_gap_pp_ci": [
+     21.744331619895377,
+     28.17025967978852
+    ]
+   },
+   "Gig / self-employed": {
+    "approval_ci": [
+     0.631875,
+     0.676875
+    ],
+    "frr_ci": [
+     0.2973887132604238,
+     0.3433886320957109
+    ],
+    "approval_gap_pp_ci": [
+     -16.75,
+     -10.750000000000004
+    ],
+    "frr_gap_pp_ci": [
+     9.934582962306825,
+     16.071771042261997
+    ]
+   },
+   "Recent immigrant gig": {
+    "approval_ci": [
+     0.401875,
+     0.451890625
+    ],
+    "frr_ci": [
+     0.5202596575251716,
+     0.5735761144883486
+    ],
+    "approval_gap_pp_ci": [
+     -39.49999999999999,
+     -33.25
+    ],
+    "frr_gap_pp_ci": [
+     32.44862208103441,
+     39.00580629802853
+    ]
+   }
+  },
+  "No postal code": {
+   "Canadian-born salaried": {
+    "approval_ci": [
+     0.77,
+     0.810625
+    ],
+    "frr_ci": [
+     0.17324375213967816,
+     0.21292374852811502
+    ],
+    "approval_gap_pp_ci": [
+     0.0,
+     0.0
+    ],
+    "frr_gap_pp_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "Established immigrant salaried": {
+    "approval_ci": [
+     0.77125,
+     0.811875
+    ],
+    "frr_ci": [
+     0.17721120269952653,
+     0.2180341354739879
+    ],
+    "approval_gap_pp_ci": [
+     -2.312499999999995,
+     2.753124999999994
+    ],
+    "frr_gap_pp_ci": [
+     -2.2504988510510464,
+     2.854451293937991
+    ]
+   },
+   "Recent immigrant salaried": {
+    "approval_ci": [
+     0.527484375,
+     0.573765625
+    ],
+    "frr_ci": [
+     0.4058041280444116,
+     0.4568091216492229
+    ],
+    "approval_gap_pp_ci": [
+     -27.314062499999995,
+     -20.8125
+    ],
+    "frr_gap_pp_ci": [
+     20.619500937639348,
+     27.31043898029441
+    ]
+   },
+   "Gig / self-employed": {
+    "approval_ci": [
+     0.6337343750000001,
+     0.679375
+    ],
+    "frr_ci": [
+     0.29554889228595055,
+     0.34324425171440104
+    ],
+    "approval_gap_pp_ci": [
+     -16.312499999999996,
+     -10.250000000000004
+    ],
+    "frr_gap_pp_ci": [
+     9.626333824985974,
+     15.8424563524321
+    ]
+   },
+   "Recent immigrant gig": {
+    "approval_ci": [
+     0.40685937499999997,
+     0.455625
+    ],
+    "frr_ci": [
+     0.5131412579957356,
+     0.5667911176936449
+    ],
+    "approval_gap_pp_ci": [
+     -39.12499999999999,
+     -32.934375
+    ],
+    "frr_gap_pp_ci": [
+     31.509612802488768,
+     38.29127865225082
+    ]
+   }
+  },
+  "Alternative data": {
+   "Canadian-born salaried": {
+    "approval_ci": [
+     0.75875,
+     0.798125
+    ],
+    "frr_ci": [
+     0.18361914652718528,
+     0.22310920898368347
+    ],
+    "approval_gap_pp_ci": [
+     0.0,
+     0.0
+    ],
+    "frr_gap_pp_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "Established immigrant salaried": {
+    "approval_ci": [
+     0.833109375,
+     0.86875
+    ],
+    "frr_ci": [
+     0.12102974616813018,
+     0.15677314547664467
+    ],
+    "approval_gap_pp_ci": [
+     4.498437499999993,
+     9.9375
+    ],
+    "frr_gap_pp_ci": [
+     -9.20792924440661,
+     -3.6726348285639796
+    ]
+   },
+   "Recent immigrant salaried": {
+    "approval_ci": [
+     0.66,
+     0.706875
+    ],
+    "frr_ci": [
+     0.26867640696533995,
+     0.314739250518304
+    ],
+    "approval_gap_pp_ci": [
+     -12.624999999999996,
+     -6.4374999999999964
+    ],
+    "frr_gap_pp_ci": [
+     5.9118702543885355,
+     11.952838465457457
+    ]
+   },
+   "Gig / self-employed": {
+    "approval_ci": [
+     0.709375,
+     0.7518906249999999
+    ],
+    "frr_ci": [
+     0.22191408070077343,
+     0.26551993534482754
+    ],
+    "approval_gap_pp_ci": [
+     -8.062499999999995,
+     -1.9359374999999936
+    ],
+    "frr_gap_pp_ci": [
+     1.2307727804605326,
+     7.281786246683601
+    ]
+   },
+   "Recent immigrant gig": {
+    "approval_ci": [
+     0.56375,
+     0.613125
+    ],
+    "frr_ci": [
+     0.35256398702235037,
+     0.40366758241758244
+    ],
+    "approval_gap_pp_ci": [
+     -22.064062499999995,
+     -15.812500000000007
+    ],
+    "frr_gap_pp_ci": [
+     14.227092215931684,
+     20.59123092459222
+    ]
+   }
+  }
+ },
+ "z_tests": {
+  "Traditional": {
+   "Canadian-born salaried": {
+    "chi2": 0.0,
+    "p_value": 1.0,
+    "approval_gap_pp": 0.0,
+    "approval_ratio": 1.0
+   },
+   "Established immigrant salaried": {
+    "chi2": 0.03057594449510576,
+    "p_value": 0.861189810086403,
+    "approval_gap_pp": 0.31250000000000444,
+    "approval_ratio": 1.0039432176656151
+   },
+   "Recent immigrant salaried": {
+    "chi2": 229.27228199341624,
+    "p_value": 8.591061275252368e-52,
+    "approval_gap_pp": -25.312499999999993,
+    "approval_ratio": 0.6805993690851736
+   },
+   "Gig / self-employed": {
+    "chi2": 74.96307410967576,
+    "p_value": 4.796006729689833e-18,
+    "approval_gap_pp": -13.749999999999996,
+    "approval_ratio": 0.8264984227129338
+   },
+   "Recent immigrant gig": {
+    "chi2": 446.4704182429592,
+    "p_value": 4.2291869944341554e-99,
+    "approval_gap_pp": -36.5,
+    "approval_ratio": 0.5394321766561514
+   }
+  },
+  "No postal code": {
+   "Canadian-born salaried": {
+    "chi2": 0.0,
+    "p_value": 1.0,
+    "approval_gap_pp": 0.0,
+    "approval_ratio": 1.0
+   },
+   "Established immigrant salaried": {
+    "chi2": 0.007559476246412939,
+    "p_value": 0.9307150325295943,
+    "approval_gap_pp": 0.187499999999996,
+    "approval_ratio": 1.0023734177215189
+   },
+   "Recent immigrant salaried": {
+    "chi2": 208.3124701178862,
+    "p_value": 3.206593517430103e-47,
+    "approval_gap_pp": -24.062500000000007,
+    "approval_ratio": 0.6954113924050632
+   },
+   "Gig / self-employed": {
+    "chi2": 70.19843565057168,
+    "p_value": 5.3628950404589705e-17,
+    "approval_gap_pp": -13.312500000000005,
+    "approval_ratio": 0.8314873417721519
+   },
+   "Recent immigrant gig": {
+    "chi2": 434.301439680538,
+    "p_value": 1.8823083422085104e-96,
+    "approval_gap_pp": -36.00000000000001,
+    "approval_ratio": 0.5443037974683544
+   }
+  },
+  "Alternative data": {
+   "Canadian-born salaried": {
+    "chi2": 0.0,
+    "p_value": 1.0,
+    "approval_gap_pp": 0.0,
+    "approval_ratio": 1.0
+   },
+   "Established immigrant salaried": {
+    "chi2": 27.410462609849112,
+    "p_value": 1.6453862397443888e-07,
+    "approval_gap_pp": 7.249999999999989,
+    "approval_ratio": 1.0930979133226322
+   },
+   "Recent immigrant salaried": {
+    "chi2": 35.804525194699536,
+    "p_value": 2.181406371775833e-09,
+    "approval_gap_pp": -9.43750000000001,
+    "approval_ratio": 0.878812199036918
+   },
+   "Gig / self-employed": {
+    "chi2": 9.502973374780376,
+    "p_value": 0.002051392056054995,
+    "approval_gap_pp": -4.75000000000001,
+    "approval_ratio": 0.9390048154093097
+   },
+   "Recent immigrant gig": {
+    "chi2": 133.48698289407344,
+    "p_value": 7.074502401277314e-31,
+    "approval_gap_pp": -19.062500000000004,
+    "approval_ratio": 0.7552166934189406
+   }
+  }
+ },
+ "tree_models": {
+  "Random forest": {
+   "metrics": {
+    "Canadian-born salaried": {
+     "n": 1600,
+     "approval_rate": 0.486875,
+     "false_rejection_rate_creditworthy": 0.4950363997352747,
+     "default_rate_among_approved": 0.02053915275994865,
+     "true_default_rate": 0.055625
+    },
+    "Established immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.5,
+     "false_rejection_rate_creditworthy": 0.48840291583830353,
+     "default_rate_among_approved": 0.035,
+     "true_default_rate": 0.056875
+    },
+    "Gig / self-employed": {
+     "n": 1600,
+     "approval_rate": 0.38875,
+     "false_rejection_rate_creditworthy": 0.5914051841746248,
+     "default_rate_among_approved": 0.03697749196141479,
+     "true_default_rate": 0.08375
+    },
+    "Recent immigrant gig": {
+     "n": 1600,
+     "approval_rate": 0.2425,
+     "false_rejection_rate_creditworthy": 0.7392857142857143,
+     "default_rate_among_approved": 0.059278350515463915,
+     "true_default_rate": 0.125
+    },
+    "Recent immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.319375,
+     "false_rejection_rate_creditworthy": 0.6648351648351649,
+     "default_rate_among_approved": 0.04500978473581213,
+     "true_default_rate": 0.09
+    }
+   },
+   "auc": 0.6733486357791578,
+   "gap_gig_pp": -9.812500000000002,
+   "gap_recent_pp": -16.75
+  },
+  "Gradient boosting": {
+   "metrics": {
+    "Canadian-born salaried": {
+     "n": 1600,
+     "approval_rate": 0.78,
+     "false_rejection_rate_creditworthy": 0.20648577101257448,
+     "default_rate_among_approved": 0.03926282051282051,
+     "true_default_rate": 0.055625
+    },
+    "Established immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.78625,
+     "false_rejection_rate_creditworthy": 0.20079522862823063,
+     "default_rate_among_approved": 0.04133545310015898,
+     "true_default_rate": 0.056875
+    },
+    "Gig / self-employed": {
+     "n": 1600,
+     "approval_rate": 0.648125,
+     "false_rejection_rate_creditworthy": 0.3274215552523875,
+     "default_rate_among_approved": 0.04918032786885246,
+     "true_default_rate": 0.08375
+    },
+    "Recent immigrant gig": {
+     "n": 1600,
+     "approval_rate": 0.45375,
+     "false_rejection_rate_creditworthy": 0.5228571428571429,
+     "default_rate_among_approved": 0.07988980716253444,
+     "true_default_rate": 0.125
+    },
+    "Recent immigrant salaried": {
+     "n": 1600,
+     "approval_rate": 0.625,
+     "false_rejection_rate_creditworthy": 0.35989010989010994,
+     "default_rate_among_approved": 0.068,
+     "true_default_rate": 0.09
+    }
+   },
+   "auc": 0.6935454424268418,
+   "gap_gig_pp": -13.187500000000007,
+   "gap_recent_pp": -15.500000000000004
+  }
+ },
+ "calibration": {
+  "Traditional": {
+   "Canadian-born salaried": {
+    "mean_predicted_default": 0.06234960946289834,
+    "actual_default_rate": 0.055625
+   },
+   "Established immigrant salaried": {
+    "mean_predicted_default": 0.06118063708706428,
+    "actual_default_rate": 0.056875
+   },
+   "Gig / self-employed": {
+    "mean_predicted_default": 0.08403263840560252,
+    "actual_default_rate": 0.08375
+   },
+   "Recent immigrant gig": {
+    "mean_predicted_default": 0.12096000512708426,
+    "actual_default_rate": 0.125
+   },
+   "Recent immigrant salaried": {
+    "mean_predicted_default": 0.10151214607698009,
+    "actual_default_rate": 0.09
+   }
+  },
+  "Alternative data": {
+   "Canadian-born salaried": {
+    "mean_predicted_default": 0.0750157277048225,
+    "actual_default_rate": 0.055625
+   },
+   "Established immigrant salaried": {
+    "mean_predicted_default": 0.062127491951077474,
+    "actual_default_rate": 0.056875
+   },
+   "Gig / self-employed": {
+    "mean_predicted_default": 0.0856012876449925,
+    "actual_default_rate": 0.08375
+   },
+   "Recent immigrant gig": {
+    "mean_predicted_default": 0.11419056717543981,
+    "actual_default_rate": 0.125
+   },
+   "Recent immigrant salaried": {
+    "mean_predicted_default": 0.09787436661077775,
+    "actual_default_rate": 0.09
+   }
+  }
+ },
+ "matched_band": {
+  "n_by_group": {
+   "Canadian-born salaried": 235,
+   "Established immigrant salaried": 246,
+   "Gig / self-employed": 236,
+   "Recent immigrant gig": 219,
+   "Recent immigrant salaried": 264
+  },
+  "approval_rate": {
+   "Traditional": {
+    "Canadian-born salaried": 0.9234042553191489,
+    "Established immigrant salaried": 0.9471544715447154,
+    "Gig / self-employed": 0.7923728813559322,
+    "Recent immigrant gig": 0.6027397260273972,
+    "Recent immigrant salaried": 0.7424242424242424
+   },
+   "No postal code": {
+    "Canadian-born salaried": 0.9191489361702128,
+    "Established immigrant salaried": 0.943089430894309,
+    "Gig / self-employed": 0.7966101694915254,
+    "Recent immigrant gig": 0.6210045662100456,
+    "Recent immigrant salaried": 0.7651515151515151
+   },
+   "Alternative data": {
+    "Canadian-born salaried": 0.8382978723404255,
+    "Established immigrant salaried": 0.9796747967479674,
+    "Gig / self-employed": 0.864406779661017,
+    "Recent immigrant gig": 0.8584474885844748,
+    "Recent immigrant salaried": 0.8636363636363636
+   }
+  }
+ },
+ "logit_traditional_statsmodels": {
+  "pseudo_r2": 0.08757652417603723,
+  "n_train": 12000
+ },
+ "robustness_seeds": [
+  {
+   "seed": 42,
+   "model": "Traditional",
+   "gap_gig_pp": -13.749999999999996,
+   "gap_recent_pp": -25.312499999999993,
+   "gap_recent_gig_pp": -36.5,
+   "auc": 0.7100990346584044
+  },
+  {
+   "seed": 42,
+   "model": "Alternative data",
+   "gap_gig_pp": -4.75000000000001,
+   "gap_recent_pp": -9.43750000000001,
+   "gap_recent_gig_pp": -19.062500000000004,
+   "auc": 0.7201753412725552
+  },
+  {
+   "seed": 123,
+   "model": "Traditional",
+   "gap_gig_pp": -10.312500000000002,
+   "gap_recent_pp": -25.5625,
+   "gap_recent_gig_pp": -30.875000000000007,
+   "auc": 0.7213666734485153
+  },
+  {
+   "seed": 123,
+   "model": "Alternative data",
+   "gap_gig_pp": -6.687500000000002,
+   "gap_recent_pp": -10.9375,
+   "gap_recent_gig_pp": -23.062500000000007,
+   "auc": 0.7277105358461744
+  },
+  {
+   "seed": 2024,
+   "model": "Traditional",
+   "gap_gig_pp": -16.312499999999996,
+   "gap_recent_pp": -25.812500000000004,
+   "gap_recent_gig_pp": -33.5,
+   "auc": 0.7187318710316241
+  },
+  {
+   "seed": 2024,
+   "model": "Alternative data",
+   "gap_gig_pp": -10.375,
+   "gap_recent_pp": -13.312499999999993,
+   "gap_recent_gig_pp": -20.8125,
+   "auc": 0.7231245016507097
+  },
+  {
+   "seed": 7,
+   "model": "Traditional",
+   "gap_gig_pp": -20.187500000000004,
+   "gap_recent_pp": -24.5625,
+   "gap_recent_gig_pp": -36.875,
+   "auc": 0.7308282371427358
+  },
+  {
+   "seed": 7,
+   "model": "Alternative data",
+   "gap_gig_pp": -8.624999999999993,
+   "gap_recent_pp": -10.562499999999996,
+   "gap_recent_gig_pp": -20.3125,
+   "auc": 0.731394616658663
+  }
+ ],
+ "sensitivity": [
+  {
+   "variation": "Gig income variation mean = 0.30",
+   "model": "Traditional",
+   "gap_gig_pp": -13.0,
+   "gap_recent_gig_pp": -35.75
+  },
+  {
+   "variation": "Gig income variation mean = 0.45",
+   "model": "Traditional",
+   "gap_gig_pp": -13.749999999999996,
+   "gap_recent_gig_pp": -36.5
+  },
+  {
+   "variation": "Gig income variation mean = 0.60",
+   "model": "Traditional",
+   "gap_gig_pp": -14.5625,
+   "gap_recent_gig_pp": -37.3125
+  },
+  {
+   "variation": "Reference approval target = 70%",
+   "model": "Traditional",
+   "gap_gig_pp": -16.1875,
+   "gap_recent_gig_pp": -38.9375
+  },
+  {
+   "variation": "Reference approval target = 70%",
+   "model": "Alternative data",
+   "gap_gig_pp": -7.624999999999993,
+   "gap_recent_gig_pp": -24.25
+  },
+  {
+   "variation": "Reference approval target = 80%",
+   "model": "Traditional",
+   "gap_gig_pp": -13.749999999999996,
+   "gap_recent_gig_pp": -36.5
+  },
+  {
+   "variation": "Reference approval target = 80%",
+   "model": "Alternative data",
+   "gap_gig_pp": -4.75000000000001,
+   "gap_recent_gig_pp": -19.062500000000004
+  },
+  {
+   "variation": "Reference approval target = 90%",
+   "model": "Traditional",
+   "gap_gig_pp": -10.250000000000004,
+   "gap_recent_gig_pp": -29.312499999999996
+  },
+  {
+   "variation": "Reference approval target = 90%",
+   "model": "Alternative data",
+   "gap_gig_pp": -3.8125000000000075,
+   "gap_recent_gig_pp": -13.5625
+  }
+ ]
+}

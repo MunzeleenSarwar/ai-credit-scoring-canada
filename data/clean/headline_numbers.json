@@ -1,0 +1,246 @@
+{
+ "lfs": {
+  "age_group": "25 to 54 years",
+  "gender": "Total - Gender",
+  "geography": "Canada",
+  "years": [
+   2006,
+   2025
+  ],
+  "emp_rate_2025": {
+   "Canadian-born": 84.9,
+   "Landed 5 years or less": 78.0,
+   "Landed 5 to 10 years": 81.7,
+   "Landed more than 10 years": 82.6
+  },
+  "unemp_rate_2025": {
+   "Canadian-born": 4.9,
+   "Landed 5 years or less": 9.4,
+   "Landed 5 to 10 years": 6.9,
+   "Landed more than 10 years": 5.9
+  },
+  "emp_gap_recent_pp_2025": -6.9,
+  "unemp_gap_recent_pp_2025": 4.5,
+  "emp_gap_recent_pp_2015": -16.6,
+  "unemp_gap_recent_pp_2015": 5.4,
+  "emp_gap_recent_pp_2019": -14.2,
+  "unemp_gap_recent_pp_2019": 4.6,
+  "emp_gap_5to10_pp_2025": -3.2,
+  "emp_gap_over10_pp_2025": -2.3,
+  "parttime_share_2025": {
+   "Canadian-born": 10.1,
+   "Landed 5 years or less": 11.9,
+   "Landed 5 to 10 years": 9.7,
+   "Landed more than 10 years": 11.0
+  },
+  "emp_gap_recent_pct_2025": -8.1
+ },
+ "lfs_models": {
+  "employment": {
+   "n_cells": 960,
+   "r_squared": 0.658,
+   "landed_5_or_less_coef": -13.21,
+   "landed_5_or_less_se": 0.84,
+   "landed_5_or_less_p": 4.3793581359419215e-55,
+   "landed_5_or_less_ci": [
+    -14.86,
+    -11.55
+   ],
+   "landed_5_to_10_coef": -6.3,
+   "landed_5_to_10_p": 2.7044597481733607e-24,
+   "landed_over_10_coef": -2.37,
+   "landed_over_10_p": 2.0135110094222554e-13,
+   "year_coef": 0.193
+  },
+  "unemployment": {
+   "n_cells": 882,
+   "r_squared": 0.495,
+   "landed_5_or_less_coef": 6.01,
+   "landed_5_or_less_se": 0.35,
+   "landed_5_or_less_p": 1.1359071347311297e-66,
+   "landed_5_or_less_ci": [
+    5.33,
+    6.69
+   ],
+   "landed_5_to_10_coef": 2.8,
+   "landed_5_to_10_p": 3.5981432775860487e-31,
+   "landed_over_10_coef": 1.23,
+   "landed_over_10_p": 1.0170689043806272e-12,
+   "year_coef": -0.069
+  }
+ },
+ "lfs_models_2019_2025": {
+  "employment": {
+   "n_cells": 336,
+   "r_squared": 0.607,
+   "landed_5_or_less_coef": -9.1,
+   "landed_5_or_less_se": 1.17,
+   "landed_5_or_less_ci": [
+    -11.4,
+    -6.8
+   ],
+   "landed_5_to_10_coef": -4.73,
+   "landed_over_10_coef": -2.36
+  },
+  "unemployment": {
+   "n_cells": 327,
+   "r_squared": 0.438,
+   "landed_5_or_less_coef": 4.73,
+   "landed_5_or_less_se": 0.48,
+   "landed_5_or_less_ci": [
+    3.78,
+    5.68
+   ],
+   "landed_5_to_10_coef": 2.11,
+   "landed_over_10_coef": 1.14
+  }
+ },
+ "nonstandard": {
+  "temporary": {
+   "slope_per_year": -0.006,
+   "slope_per_10_years_pp": -0.06,
+   "p_value": 0.7690344220123179,
+   "r_squared": 0.004,
+   "value_first": 11.3,
+   "year_first": 1997,
+   "value_last": 11.8,
+   "year_last": 2025
+  },
+  "self_employed": {
+   "slope_per_year": -0.111,
+   "slope_per_10_years_pp": -1.11,
+   "p_value": 6.568413343986651e-15,
+   "r_squared": 0.757,
+   "value_first": 17.1,
+   "year_first": 1997,
+   "value_last": 12.9,
+   "year_last": 2025
+  },
+  "part_time": {
+   "slope_per_year": -0.007,
+   "slope_per_10_years_pp": -0.07,
+   "p_value": 0.5148599472216074,
+   "r_squared": 0.013,
+   "value_first": 19.1,
+   "year_first": 1997,
+   "value_last": 18.2,
+   "year_last": 2025
+  },
+  "temporary_2025_breakdown": {
+   "term_or_contract": 1147.0,
+   "seasonal": 383.0,
+   "casual": 505.0,
+   "temporary_total": 2170.0,
+   "employees_total": 18318.0
+  },
+  "temp_share_by_sex_model": {
+   "female_level_pp_at_2011": 1.24,
+   "year_x_female_p": 0.5886037440707391,
+   "r_squared": 0.379,
+   "temp_share_men_2025": 11.1,
+   "temp_share_women_2025": 12.7
+  }
+ },
+ "housing": {
+  "years_available": [
+   2021,
+   2022
+  ],
+  "rate_2022": {
+   "Non-immigrants": 8.1,
+   "Immigrants": 11.1,
+   "Immigrants, 5 years or less in Canada": 10.9,
+   "Immigrants, more than 5 years to 10 years in Canada": 8.9,
+   "Immigrants, more than 10 years in Canada": 11.6,
+   "Non-permanent residents": 15.6
+  },
+  "ci_2022": {
+   "Non-immigrants": [
+    7.3,
+    8.8
+   ],
+   "Immigrants": [
+    9.8,
+    12.5
+   ],
+   "Immigrants, 5 years or less in Canada": [
+    7.9,
+    14.9
+   ],
+   "Immigrants, more than 5 years to 10 years in Canada": [
+    6.4,
+    12.4
+   ],
+   "Immigrants, more than 10 years in Canada": [
+    10.0,
+    13.5
+   ],
+   "Non-permanent residents": [
+    9.5,
+    25.0
+   ]
+  },
+  "rate_2021": {
+   "Non-immigrants": 6.3,
+   "Immigrants": 9.2,
+   "Immigrants, 5 years or less in Canada": 14.0,
+   "Immigrants, more than 5 years to 10 years in Canada": 8.1,
+   "Immigrants, more than 10 years in Canada": 8.3,
+   "Non-permanent residents": 13.4
+  },
+  "rate_2018": {
+   "Non-immigrants": null,
+   "Immigrants": null,
+   "Immigrants, 5 years or less in Canada": null,
+   "Immigrants, more than 5 years to 10 years in Canada": null,
+   "Immigrants, more than 10 years in Canada": null,
+   "Non-permanent residents": null
+  },
+  "lpm_recent_coef_pp": 4.8,
+  "lpm_npr_coef_pp": 7.3,
+  "lpm_r_squared": 0.94,
+  "by_tenure_latest_year": {
+   "year": 2022,
+   "recent_renter": 15.1,
+   "recent_owner": 4.1,
+   "nonimm_renter": 19.8,
+   "nonimm_owner": 3.9
+  }
+ },
+ "sfs_general": {
+  "median_net_worth_all_ages": {
+   "2016": 361000.0,
+   "2019": 381100.0,
+   "2023": 519700.0
+  },
+  "pct_holding_credit_card_debt": {
+   "2016": 37.7,
+   "2019": 37.3,
+   "2023": 36.0
+  },
+  "median_credit_card_debt_holders": {
+   "2016": 3700.0,
+   "2019": 3500.0,
+   "2023": 4500.0
+  },
+  "note": "Public SFS table 11-10-0016-01 has no immigrant status breakdown. Immigrant wealth figures come from the published StatCan study recorded in Sourced_Aggregates."
+ },
+ "household_credit": {
+  "dec_2024_total_bn": 3084.03,
+  "dec_2024_credit_cards_bn": 111.0,
+  "latest": {
+   "Total credit liabilities of households": {
+    "date": "2026-08",
+    "value_mn": 3298195.0
+   },
+   "Credit cards": {
+    "date": "2026-08",
+    "value_mn": 121182.0
+   },
+   "Residential mortgages": {
+    "date": "2026-08",
+    "value_mn": 2449655.0
+   }
+  }
+ }
+}
